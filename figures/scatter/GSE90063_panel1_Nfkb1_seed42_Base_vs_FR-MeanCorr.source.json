@@ -1,0 +1,10 @@
+﻿{
+  "figure": "GSE90063_panel1_Nfkb1_seed42_Base_vs_FR-MeanCorr",
+  "scope": "old latent-additive-dual-benchmark Phase 1 sealed result",
+  "fold": "panel1__GSE90063_Nfkb1",
+  "seed": 42,
+  "methods": ["Base", "FR + MeanCorr"],
+  "points": 42000,
+  "source": "post-prediction sealed Wave1 scorer",
+  "note": "Representative scatter only. It is not a replacement for the 11-method summary table. No point-level arrays were found in the public repository for the remaining methods."
+}
