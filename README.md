@@ -9,7 +9,9 @@
 
 以上诊断按每库 12 个方向 × 6 个种子统计。历史9方向页是本库完整12方向中的 P2–P4 子集，供旧口径复核。**表末“针对的漏洞”标注设计目的，点击可核对实际效果。** 原版与普通微调仅作对照。
 
-[GSE90063 · 全部12方向](README.md#ranking) · [GSE211862 · 全部12方向](gse211862.md#ranking) · [历史9方向子集](small9.md#ranking) · [论文中的性能变化](#paper-results) · [方法与论文](sources.md) · [同起点对照](byloss/README.md) · [逐靶曲线](byloss/plots/README.md) · [复算](byloss/protocol.md#verify)
+[GSE90063 · 全部12方向](README.md#ranking) · [GSE211862 · 全部12方向](gse211862.md#ranking) · [历史9方向子集](small9.md#ranking)
+
+> **最新有效结果**：[Phase 1 十一项双库正式结果](phase1_11_methods.md)。该页与旧的方向汇总页分开，避免把候选筛选结果误读为 Top‑3 全数据扩展。 · [论文中的性能变化](#paper-results) · [方法与论文](sources.md) · [同起点对照](byloss/README.md) · [逐靶曲线](byloss/plots/README.md) · [复算](byloss/protocol.md#verify)
 
 <a id="byloss"></a>
 <a id="ranking"></a>
