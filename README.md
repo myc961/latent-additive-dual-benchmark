@@ -88,3 +88,8 @@
 - [GSE211862 12方向 · A2 + CatBoost/TabM](methods/LA-Decoder-GBDT-TabM.md)
 
 当前链接展示的是新实验的可见验证预览。正式 144 组训练和独立评分完成后，最终表格会在同一页面补齐。
+
+
+## Figures
+
+[Open the Phase 1 figure index](figures/README.md)
