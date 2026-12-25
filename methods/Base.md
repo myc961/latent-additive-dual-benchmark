@@ -1,5 +1,6 @@
 # 原版 LA · 原版
 
+[Figure index](../figures/README.md)
 [首页](../README.md#ranking) · [GSE90063 全部方向](../all.md#ranking) · [GSE211862](../gse211862.md#ranking) · [指标定义](../columns.md) · [逐组分数](../data/paired.csv) · [本文曲线](#curves)
 
 **①–⑤**　共同对照，保留双编码器、加法和解码器。
