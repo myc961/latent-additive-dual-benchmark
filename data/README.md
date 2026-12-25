@@ -7,11 +7,13 @@
 | 列 | 含义 |
 |---|---|
 | dataset、fold、seed、method | 数据集、方向、种子和配置编号。例，panel2__GSE90063_Nfkb1 代表第 2 个组合隐藏 Nfkb1 |
-| cos、mmd、rmse | Cosine logFC、MMD PCA、基因均值 RMSE |
+| cos、mmd、rmse | Cosine logFC、MMD PCA、基因均值 RMSE，分别对应方向、群体分布和平均表达幅度 |
 | same_r、win | 同检查点靶点效应差相关、A 的误差是否优于三查询公共均值，1 为胜、0 为其余 |
 | var_ratio | 批内方差比 |
 | nonpositive_log | 批均值加伪计数后非正的批次与基因分量数 |
 | neg_cells_entries | A 查询的负预测条目总数，按细胞与基因组合计数 |
+
+这些列回答的是不同生物学问题。MMD PCA 下降不能单独证明单靶方向恢复，RMSE 下降不能单独证明单细胞异质性恢复，same_r 不能单独证明因果机制，var_ratio 接近 1 也不能说明每种细胞都恢复正确。请结合[指标公式与证据边界](../columns.md#指标的生物学含义与证据边界)和[表格逐项说明](../columns.md#表格与数据列逐项说明)阅读。
 
 [ranking.csv](ranking.csv) 共 57 行。directions 为方向数，pairs 为组数，delta 和 up 为相对 Base 的余弦差及上涨方向数，invalid 为配对无效组数。strict_cos 与 strict_delta 在保留组中计算。win 在汇总表为胜数。**空白表示缺失**，例如 GSE90063 的历史 FT、BB 缺完整的同检查点 B、C 查询，因此不补算 same_r 或胜数。
 
