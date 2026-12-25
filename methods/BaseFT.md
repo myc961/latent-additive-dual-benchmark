@@ -1,5 +1,6 @@
 # Base＋FT · 微调对照
 
+[Figure index](../figures/README.md)
 [首页](../README.md#ranking) · [GSE90063 全部方向](../all.md#ranking) · [GSE211862](../gse211862.md#ranking) · [指标定义](../columns.md) · [逐组分数](../data/paired.csv) · [本文曲线](#curves)
 
 **⑥ 普通微调**　同预算对照。基准为未微调的 Base。
