@@ -4,6 +4,8 @@
 
 **②＋⑤**　同时改变两处。请看两因素对照。
 
+**针对的漏洞**　[减法失效](../diagnostics/target-specificity.md) ＋ [方差坍缩](../diagnostics/within-batch-variance.md)
+
 ## 原理与接入位置
 
 对 02 FR 的原始预测执行与 Base＋MeanCorr 完全相同的校正。沿用 FR 检查点，无额外训练。用 FR 原始预测隔离输出校正的贡献，用 Base＋MeanCorr 隔离 FR 的贡献。
