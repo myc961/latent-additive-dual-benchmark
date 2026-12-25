@@ -64,3 +64,8 @@
 - 以上结果是 Phase 1 的两个原始数据集和各自完整12方向，不能代替 Phase 2 的新增背景扩展。
 - P2‑1A 旧批次 288 组已作废。v2 首折真实代码门控通过前，不启动 P2‑1B 或 GSE90063 扩展。
 - 具体训练曲线、逐组分数和工程验收记录仍保存在项目正式交付目录中。
+
+
+## Figures
+
+[Open the Phase 1 figure index](figures/README.md)
