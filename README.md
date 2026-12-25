@@ -82,3 +82,9 @@
 2026-12-25 · 截至第三批正式验收。11 项中的 9 项已验收，共 1,296 个候选组合。09 中心化 Sinkhorn 与 10 纯 Monge Gap 尚无本版可用的正式验收结果。历史配置和输出校正不计入 11 项。这里的排序仅描述已封存测试表现，后续选法只允许使用可见验证信息。
 
 [双库逐组分数](data/paired.csv) · [三表汇总](data/ranking.csv) · [数据说明](data/README.md) · [上版项目](https://github.com/myc961/latent-additive-cosine-logfc) · [返回表首](#ranking)
+
+## LA Decoder 新实验预览
+
+- [GSE211862 12方向 · A2 + CatBoost/TabM](methods/LA-Decoder-GBDT-TabM.md)
+
+当前链接展示的是新实验的可见验证预览。正式 144 组训练和独立评分完成后，最终表格会在同一页面补齐。
