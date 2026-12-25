@@ -1,5 +1,6 @@
 # Base＋MeanCorr · 后处理对照
 
+[Figure index](../figures/README.md)
 [首页](../README.md#ranking) · [GSE90063 全部方向](../all.md#ranking) · [GSE211862](../gse211862.md#ranking) · [指标定义](../columns.md) · [逐组分数](../data/paired.csv) · [本文曲线](#curves)
 
 **⑤ 后处理**　零训练对照。检验只调整细胞离散程度能改变多少 MMD。
