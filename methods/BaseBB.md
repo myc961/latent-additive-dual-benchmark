@@ -1,5 +1,6 @@
 # Base＋BB · 微调对照
 
+[Figure index](../figures/README.md)
 [首页](../README.md#ranking) · [GSE90063 全部方向](../all.md#ranking) · [GSE211862](../gse211862.md#ranking) · [指标定义](../columns.md) · [逐组分数](../data/paired.csv) · [本文曲线](#curves)
 
 **⑥ 约束微调**　用 BB−FT 隔离约束贡献。单批单列。
