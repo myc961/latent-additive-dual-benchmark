@@ -4,7 +4,7 @@ This directory belongs to the public `latent-additive-dual-benchmark` repository
 
 ## Sealed scatter plot
 
-[Open the PNG scatter plot](scatter/GSE90063_panel1_Nfkb1_seed42_Base_vs_FR-MeanCorr.png) · [Source and scope](scatter/GSE90063_panel1_Nfkb1_seed42_Base_vs_FR-MeanCorr.source.json)
+[Open the PNG scatter plot](scatter/GSE90063_panel1_Nfkb1_seed42_Base_vs_FR-MeanCorr.png) · [SVG](scatter/GSE90063_panel1_Nfkb1_seed42_Base_vs_FR-MeanCorr.svg) · [PDF](scatter/GSE90063_panel1_Nfkb1_seed42_Base_vs_FR-MeanCorr.pdf) · [Source and scope](scatter/GSE90063_panel1_Nfkb1_seed42_Base_vs_FR-MeanCorr.source.json)
 
 The figure uses a sealed post-prediction scorer for `GSE90063 / panel1 / Nfkb1 / seed 42`. It compares the original Base prediction with `FR + MeanCorr`, with measured single-target effects on the x-axis and predicted single-target effects on the y-axis. The points cover 7 batches × 3 targets × 2,000 genes. This is a representative figure. The public repository does not contain point-level sealed arrays for every Phase 1 method, so method-specific scatter plots are not fabricated.
 
